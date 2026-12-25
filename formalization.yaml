@@ -1,0 +1,54 @@
+version: "v0.4"
+project:
+  name: Square Root Multiplicities of Order-Preserving Transformations with Interval Image
+  description: >-
+    We count compositional square roots inside the monoid of order-preserving
+    transformations with interval image on a labelled finite chain. The results
+    give sharp extrema and their equality cases, a census by multiplicity,
+    eventual polynomials at fixed image margins and the first correction
+    to the proportion with a unique root.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.CO, math.GR]
+  msc2020: [20M20, 05A15]
+sources:
+  - title: Square Root Multiplicities of Order-Preserving Transformations with Interval Image
+    type: article
+    id: 10.5281/zenodo.25620237
+    location: https://doi.org/10.5281/zenodo.25620237
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Version v1.1 of the preprint and the accompanying Lean development.
+status:
+  scope: >-
+    All 296 named theorem declarations in the released Lean source. The
+    concordance in RESULTS.md maps the results, including unnumbered claims,
+    examples and the numerical table, to statements and proofs. Challenge
+    imports only Std. The solution has no placeholders.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        Codex assisted with the literature search, research, proofs,
+        manuscript, computational checks, Lean code, statement extraction
+        and verification. The Lean development uses version 4.37.1 with Std.
+  notes: Jin Xu is the responsible maintainer.
+review:
+  status: self-assessed
+fidelity:
+  divergences: >-
+    The chain has N+1 elements. Maps are extended constantly to the right.
+    Finite counts use exhaustive lists without duplicates. A Boolean predicate
+    selects multiplicities. Shifted binomial expansions and exact differences
+    give polynomial degrees and factorial-scaled coefficients from t >= L-d. Limits use
+    eventual comparisons with arbitrary strict rational bounds. Mechanical
+    checks do not certify the prose translation or claims of priority.
